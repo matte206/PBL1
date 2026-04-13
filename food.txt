@@ -1,0 +1,22 @@
+1   Tom hum nuong pho mai    900.000
+2   So diep nuong mo hanh    150.000
+3   Hau nuong pho mai        330.000
+4   Cua rang me              670.000
+5   Lau hai san chua cay     600.000
+6   Goi sua                  250.000
+7   Ghe hap bia              800.000
+8   Bo nuong la lot          250.000
+9   Ga nuong mat ong         300.000
+10  Vit nuong chao           350.000
+11  Lau thai chua cay        500.000
+12  Pho                      100.000
+13  Cha ca la vong           200.000
+14  Com tam                  80.000
+15  Hoanh thanh ngu vi       500.000
+16  Vang do Bordeaux         870.000
+17  Vang trang Chardonnay    879.000
+18  Johnnie Walker Blue Label678.000
+19  Prosecco                 700.000
+20  Nuoc ep luu tuoi         99.000
+21  Nuoc ep viet quat        85.000
+22  Detox chanh sa mat ong   80.000
